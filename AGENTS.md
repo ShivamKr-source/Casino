@@ -39,4 +39,6 @@ For a requested release, build the current `main`, then update `index.html`, `as
 
 ## Prompt for your next change
 
+For a single block with the app context, repo links, and release commands, use the [full copy-paste prompt](docs/AI-AGENT-PROMPT.md).
+
 > Read `AGENTS.md` and `README.md` in the Casino Wonders repository. Implement [describe the change]. Keep the existing rules and saved sessions compatible unless my request changes them. Run `npm test` and `npm run build`, and verify the affected flow in a browser. If I ask for a release, follow the GitHub Pages steps.

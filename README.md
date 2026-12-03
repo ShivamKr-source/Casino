@@ -4,7 +4,7 @@ A European single-zero roulette game with a 1,000-credit virtual bankroll. Casin
 
 [Play Casino Wonders](https://shivamkr-source.github.io/Casino/)
 
-When handing a change to an AI agent, start with the [project handoff](AGENTS.md) for the code map, game rules, build steps, and a reusable prompt.
+When handing a change to an AI agent, start with the [copy-paste prompt](docs/AI-AGENT-PROMPT.md) and the [project handoff](AGENTS.md).
 
 ## Run locally
 
