@@ -2,6 +2,10 @@
 
 A European single-zero roulette game with a 1,000-credit virtual bankroll. Casino Wonders runs in the browser and is built with React, TypeScript, and Vite.
 
+[Play Casino Wonders](https://shivamkr-source.github.io/Casino/)
+
+When handing a change to an AI agent, start with the [project handoff](AGENTS.md) for the code map, game rules, build steps, and a reusable prompt.
+
 ## Run locally
 
 Use Node.js 22.18 or newer and npm.
