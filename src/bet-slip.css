@@ -1,0 +1,106 @@
+.bet-slip {
+  flex-shrink: 0;
+  margin-top: 12px;
+  border: 1px solid #44313d;
+  border-radius: 9px;
+  background: linear-gradient(105deg, #251920, #19151a 60%);
+}
+
+.bet-slip-toggle {
+  min-height: 44px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+.bet-slip-toggle:hover { background: #ef597b10; }
+.bet-slip-toggle::-webkit-details-marker { display: none; }
+.bet-slip-toggle::marker { content: ""; }
+.bet-slip-title { font-size: 13px; font-weight: 750; }
+.bet-slip-count { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+
+.bet-slip-chip {
+  width: 15px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 2px dotted #dc8a99;
+  border-radius: 50%;
+  color: #f9b8c0;
+  box-shadow: 0 0 0 1px #74424f;
+}
+.bet-slip-chip::after {
+  content: "";
+  width: 6px;
+  aspect-ratio: 1;
+  border: 1px solid currentColor;
+  border-radius: inherit;
+}
+.bet-slip-chevron {
+  width: 7px;
+  height: 7px;
+  margin: -3px 2px 0;
+  border-right: 1px solid #edc1c9;
+  border-bottom: 1px solid #edc1c9;
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+}
+.bet-slip[open] .bet-slip-chevron { transform: translateY(3px) rotate(225deg); }
+.bet-slip-empty {
+  border-top: 1px solid #44313d;
+  padding: 11px 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.bet-slip-list {
+  max-height: 13rem;
+  margin: 0;
+  padding: 0 12px;
+  overflow: auto;
+  border-top: 1px solid #44313d;
+  list-style: none;
+}
+.bet-slip-item {
+  min-height: 50px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 0;
+}
+.bet-slip-item + .bet-slip-item { border-top: 1px solid #3f3039; }
+.bet-slip-selection {
+  display: grid;
+  gap: 3px;
+  overflow-wrap: anywhere;
+}
+.bet-slip-selection strong, .bet-slip-stake { font-size: 12px; }
+.bet-slip-selection span { color: var(--muted); font-size: 11px; }
+.bet-slip-stake {
+  text-align: right;
+  font-weight: 800;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.bet-slip-remove {
+  min-height: 34px;
+  padding: 0 9px;
+  border: 1px solid #5f404c;
+  border-radius: 6px;
+  background: #311f28;
+  color: #f8c0ca;
+  font-size: 11px;
+  font-weight: 750;
+}
+.bet-slip-remove:not(:disabled):hover { background: #472735; border-color: #996273; }
+.bet-slip-remove:disabled { opacity: .55; }
+
+@media (max-width: 600px) {
+  .bet-slip-toggle, .bet-slip-list { padding-inline: 10px; }
+  .bet-slip-item { gap: 8px; }
+  .bet-slip-remove { min-height: 40px; padding-inline: 8px; }
+}
